@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  font: 14px/1.5 system-ui, sans-serif;
+  background: #17191f;
+  color: #eef0f6;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.intro,
+.note {
+  color: #c1c6d4;
+}
+
+#site {
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aebeff;
+  border-radius: 8px;
+  background: #aebeff;
+  color: #141a32;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  background: #303a58;
+  color: #eef0f6;
+}
+
+button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+#status {
+  min-height: 3em;
+}
+
+#status.error {
+  color: #ffb5b5;
+}
+
+.note,
+.privacy {
+  font-size: 12px;
+}
+
+.privacy {
+  margin-bottom: 0;
+  color: #b7e5cd;
+}

@@ -1,0 +1,11 @@
+@media screen {
+  :root[data-local-negative-colours="enabled"] {
+    background-color: #ffffff !important;
+    color-scheme: light !important;
+    filter: invert(1) !important;
+  }
+
+  :root[data-local-negative-colours="enabled"] :is(img, input[type="image"], svg image) {
+    filter: invert(1) !important;
+  }
+}
